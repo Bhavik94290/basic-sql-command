@@ -203,4 +203,29 @@ having max(marks) > 90;
 -- HAVING condition
 -- ORDER BY column(s) ASC;
 
+-- table related Query
+set sql_safe_updates = 0;
 
+update student 
+set grade = "O"
+where grade = "A";
+
+select * from student;
+
+update student 
+set marks = 97
+where rollno = 104;
+
+select * from student;
+
+update student 
+set grade = "B"
+where marks between 80 and 90; 
+
+select * from student;
+
+-- Delete query 
+delete from student
+where marks < 33;
+
+select * from student;
